@@ -9,27 +9,17 @@ const SafeAreaView = styled(RNSafeAreaView);
 export default function App() {
   return (
     <SafeAreaView className="flex-1 bg-background p-5">
-      <Text className="text-xl font-bold text-success">
-        Welcome to Nativewind!
+      <Text className="text-5xl font-sans-bold">
+        Home
       </Text>
-      <Link href="/onboarding" className="mt-4 bg-primary text-white p-4">
+      <Link href="/onboarding" className="mt-4 font-sans-bold bg-primary text-white p-4">
         Go to onboarding
       </Link>
-      <Link href="/(auth)/sign-in" className="mt-4 bg-primary text-white p-4">
+      <Link href="/(auth)/sign-in" className="mt-4 font-sans-bold bg-primary text-white p-4">
         Go to sign in
       </Link>
-      <Link href="/(auth)/sign-up" className="mt-4 bg-primary text-white p-4">
+      <Link href="/(auth)/sign-up" className="mt-4 font-sans-bold bg-primary text-white p-4">
         Go to sign up
-      </Link>
-
-      <Link href="/subscriptions/spotify" className="mt-4 bg-primary text-white p-4">
-        Spotify Subscriptions
-      </Link>
-      <Link
-        href={{ pathname: '/subscriptions/[id]', params: { id: 'netflix' } }}
-        className="mt-4 bg-primary text-white p-4"
-      >
-        Netflix Subscriptions
       </Link>
     </SafeAreaView>
   );
